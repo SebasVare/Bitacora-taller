@@ -1,0 +1,216 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f0f4f8;
+    color: #2d3748;
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.container {
+    background: #ffffff;
+    max-width: 650px;
+    width: 100%;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+}
+
+h2, h3, h4 {
+    color: #1a202c;
+    margin-top: 0;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 5px;
+    font-size: 14px;
+}
+
+.acciones-lista {
+    font-size: 13px;
+    margin-bottom: 8px;
+}
+
+.btn-link {
+    background: none;
+    border: none;
+    color: #3182ce;
+    cursor: pointer;
+    padding: 0;
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+/* Contenedor Scrollable Ajustado para Filas complejas */
+.lista-herramientas-scroll {
+    border: 1px solid #cbd5e0;
+    border-radius: 6px;
+    padding: 10px;
+    max-height: 280px;
+    overflow-y: auto;
+    background: #f7fafc;
+}
+
+.categoria-titulo {
+    margin: 10px 0 8px 0;
+    color: #4a5568;
+    border-bottom: 1px solid #e2e8f0;
+    padding-bottom: 3px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+/* Fila de herramienta con su combo al lado */
+.fila-herramienta {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 6px 4px;
+    border-bottom: 1px dashed #edf2f7;
+}
+
+.chk-label {
+    display: flex;
+    align-items: center;
+    font-weight: normal;
+    font-size: 14px;
+    cursor: pointer;
+    flex: 1;
+}
+
+.chk-label input {
+    margin-right: 10px;
+    width: 16px;
+    height: 16px;
+}
+
+.select-estado-mini {
+    width: 160px;
+    padding: 4px;
+    font-size: 12px;
+    border: 1px solid #cbd5e0;
+    border-radius: 4px;
+    background-color: white;
+}
+
+select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #cbd5e0;
+    border-radius: 6px;
+    font-size: 15px;
+    background-color: white;
+}
+
+.botones-container {
+    display: flex;
+    gap: 12px;
+    margin-top: 10px;
+}
+
+.btn-main {
+    flex: 1;
+    background-color: #3182ce;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.btn-excel {
+    flex: 1;
+    background-color: #1f7244;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.btn-excel:hover {
+    background-color: #154c2e;
+}
+
+/* Sección de la Tabla acumulativa */
+.historial-section {
+    margin-top: 25px;
+    padding-top: 20px;
+    border-top: 2px solid #e2e8f0;
+}
+
+.tabla-contenedor {
+    max-height: 200px;
+    overflow-y: auto;
+    border: 1px solid #cbd5e0;
+    border-radius: 6px;
+    margin-bottom: 10px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+    text-align: left;
+}
+
+th {
+    background-color: #edf2f7;
+    color: #4a5568;
+    padding: 8px;
+    position: sticky;
+    top: 0;
+    border-bottom: 2px solid #cbd5e0;
+}
+
+td {
+    padding: 8px;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.btn-delete-row {
+    background: #fed7d7;
+    color: #c53030;
+    border: none;
+    padding: 2px 6px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.btn-danger {
+    background-color: #e53e3e;
+    color: white;
+    border: none;
+    padding: 6px 12px;
+    font-size: 12px;
+    border-radius: 4px;
+    cursor: pointer;
+    float: right;
+}
+
+.qr-container {
+    text-align: center;
+    margin-top: 25px;
+    padding-top: 20px;
+    border-top: 1px solid #e2e8f0;
+    clear: both;
+}
+
+#qr-info {
+    margin-top: 10px;
+    font-size: 13px;
+    color: #718096;
+    white-space: pre-line;
+}

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Control de Inventario y Herramientas</title>
+    <script src="https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js"></script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <div class="container">
+        <h2>Asignación y Movimientos de Almacén</h2>
+        
+        <form id="toolForm">
+            <div class="form-group">
+                <label for="trabajador">Trabajador / Responsable:</label>
+                <select id="trabajador" name="trabajador">
+                    <option value="Alberto">Alberto</option>
+                    <option value="Santiago">Santiago</option>
+                    <option value="Carlos">Carlos</option>
+                    <option value="Ricardo">Ricardo</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label>Selecciona las Herramientas y su Estado/Movimiento:</label>
+                <div class="acciones-lista">
+                    <button type="button" id="btn-desmarcar-todas" class="btn-link">Limpiar Selecciones</button>
+                </div>
+                
+                <div class="lista-herramientas-scroll" id="lista-herramientas">
+                    </div>
+            </div>
+
+            <div class="botones-container">
+                <button type="submit" class="btn-main">➕ Añadir al Historial del Día</button>
+                <button type="button" id="btn-excel" class="btn-excel">📥 Descargar Todo a Excel</button>
+            </div>
+        </form>
+
+        <div class="historial-section">
+            <h3>Movimientos Acumulados para el Excel</h3>
+            <div class="tabla-contenedor">
+                <table id="tablaHistorial">
+                    <thead>
+                        <tr>
+                            <th>Trabajador</th>
+                            <th>Herramienta</th>
+                            <th>Movimiento / Estado</th>
+                            <th>Acción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr id="fila-vacia"><td colspan="4" style="text-align: center; color: #a0aec0;">No hay registros añadidos hoy</td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <button type="button" id="btn-limpiar-tabla" class="btn-danger">Clear / Reiniciar Tabla del Día</button>
+        </div>
+
+        <div class="qr-container">
+            <h3>Código QR Generado (Último Movimiento Añadido)</h3>
+            <div id="qrcode"></div>
+            <p id="qr-info"></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
